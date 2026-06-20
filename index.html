@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DevSpace is a responsive developer resource hub built with semantic HTML, CSS, and vanilla JavaScript." />
+  <title>DevSpace | Developer Resource Hub</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&family=Roboto:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#" class="logo" aria-label="DevSpace home">
+        <span class="logo-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="logo-text">DevSpace</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Open navigation menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#tools" class="nav-link">Tools</a></li>
+        <li><a href="#articles" class="nav-link">Articles</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Suggest</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Developer resource hub</p>
+          <h1 id="hero-heading">Build faster with a clean map of the web.</h1>
+          <p class="hero-subtitle">
+            DevSpace collects trusted tools, compact articles, and practical references
+            for developers who want less searching and more shipping.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a href="#tools" class="btn btn-primary">Explore tools</a>
+            <a href="#articles" class="btn btn-secondary">Read articles</a>
+          </div>
+        </div>
+
+        <div class="blueprint-panel" aria-label="Responsive interface blueprint">
+          <div class="device-bar" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="blueprint-grid" aria-hidden="true">
+            <div class="bp-nav"></div>
+            <div class="bp-hero"></div>
+            <div class="bp-side"></div>
+            <div class="bp-card"></div>
+            <div class="bp-card"></div>
+            <div class="bp-card"></div>
+            <div class="bp-footer"></div>
+          </div>
+          <pre class="code-sample"><code>const stack = ["HTML", "CSS", "JS"];
+const goal = "responsive UI";
+ship(stack, goal);</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="DevSpace community stats">
+      <div class="container">
+        <ul class="stats-list">
+          <li>
+            <strong><span class="stat-number" data-target="120">0</span><span class="stat-unit">+</span></strong>
+            <span>Tools listed</span>
+          </li>
+          <li>
+            <strong><span class="stat-number" data-target="48">0</span><span class="stat-unit">+</span></strong>
+            <span>Articles</span>
+          </li>
+          <li>
+            <strong><span class="stat-number" data-target="4200">0</span><span class="stat-unit">+</span></strong>
+            <span>Developers</span>
+          </li>
+          <li>
+            <strong><span class="stat-number" data-target="99">0</span><span class="stat-unit">%</span></strong>
+            <span>Free access</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="tools-section" id="tools" aria-labelledby="tools-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Curated toolkit</p>
+          <h2 id="tools-heading">Handpicked developer tools</h2>
+          <p>Filter by workflow and find a reliable starting point for your next build.</p>
+        </header>
+
+        <div class="filter-bar" role="group" aria-label="Filter tools by category">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="frontend" aria-pressed="false">Frontend</button>
+          <button class="filter-btn" type="button" data-filter="backend" aria-pressed="false">Backend</button>
+          <button class="filter-btn" type="button" data-filter="design" aria-pressed="false">Design</button>
+          <button class="filter-btn" type="button" data-filter="devops" aria-pressed="false">DevOps</button>
+        </div>
+
+        <div class="tools-grid" id="toolsGrid">
+          <article class="tool-card" data-category="frontend">
+            <span class="tool-icon" aria-hidden="true">CSS</span>
+            <div>
+              <h3>CSS Grid Generator</h3>
+              <p>Visual grid planning with clean CSS output for responsive layouts.</p>
+              <span class="tag">Frontend</span>
+            </div>
+          </article>
+
+          <article class="tool-card" data-category="design">
+            <span class="tool-icon" aria-hidden="true">UI</span>
+            <div>
+              <h3>Figma</h3>
+              <p>Collaborative interface design, wireframing, and component planning.</p>
+              <span class="tag">Design</span>
+            </div>
+          </article>
+
+          <article class="tool-card" data-category="backend">
+            <span class="tool-icon" aria-hidden="true">API</span>
+            <div>
+              <h3>Postman</h3>
+              <p>Build, test, document, and share API workflows in one place.</p>
+              <span class="tag">Backend</span>
+            </div>
+          </article>
+
+          <article class="tool-card" data-category="devops">
+            <span class="tool-icon" aria-hidden="true">OPS</span>
+            <div>
+              <h3>Docker</h3>
+              <p>Package apps into containers that behave consistently across machines.</p>
+              <span class="tag">DevOps</span>
+            </div>
+          </article>
+
+          <article class="tool-card" data-category="frontend">
+            <span class="tool-icon" aria-hidden="true">A11Y</span>
+            <div>
+              <h3>Lighthouse</h3>
+              <p>Audit performance, accessibility, SEO, and web best practices quickly.</p>
+              <span class="tag">Frontend</span>
+            </div>
+          </article>
+
+          <article class="tool-card" data-category="design">
+            <span class="tool-icon" aria-hidden="true">CLR</span>
+            <div>
+              <h3>Coolors</h3>
+              <p>Generate balanced palettes and export them for design systems.</p>
+              <span class="tag">Design</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="articles-section" id="articles" aria-labelledby="articles-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Reading list</p>
+          <h2 id="articles-heading">Practical notes for modern frontend work</h2>
+          <p>Short reads focused on semantics, responsive architecture, and UI quality.</p>
+        </header>
+
+        <div class="articles-grid">
+          <article class="article-card article-featured">
+            <div class="article-meta">
+              <span class="tag tag-blue">Deep dive</span>
+              <time datetime="2026-06-10">Jun 10, 2026</time>
+            </div>
+            <h3>Why mobile-first architecture still wins</h3>
+            <p>Start with the essential layout, then expand with media queries so every screen gets a focused experience.</p>
+            <a href="#" class="article-link" aria-label="Read article: Why mobile-first architecture still wins">Read article</a>
+          </article>
+
+          <article class="article-card">
+            <div class="article-meta">
+              <span class="tag tag-blue">Guide</span>
+              <time datetime="2026-06-05">Jun 5, 2026</time>
+            </div>
+            <h3>Semantic HTML is the first accessibility feature</h3>
+            <p>Landmarks, headings, and meaningful content structure give users and tools a clear map.</p>
+            <a href="#" class="article-link" aria-label="Read article: Semantic HTML is the first accessibility feature">Read article</a>
+          </article>
+
+          <article class="article-card">
+            <div class="article-meta">
+              <span class="tag tag-blue">Checklist</span>
+              <time datetime="2026-05-28">May 28, 2026</time>
+            </div>
+            <h3>A quick audit before you submit</h3>
+            <p>Check keyboard focus, form states, layout shifts, contrast, and horizontal overflow before calling the page done.</p>
+            <a href="#" class="article-link" aria-label="Read article: A quick audit before you submit">Read article</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="eyebrow">Why it exists</p>
+          <h2 id="about-heading">A calmer entry point for busy developers.</h2>
+          <p>
+            DevSpace is a fictional but realistic resource hub built for Project 1:
+            semantic HTML, responsive CSS, and JavaScript interactions without any frameworks.
+          </p>
+          <p>
+            The layout follows a mobile-first strategy, uses CSS Grid for page-level structure,
+            Flexbox for components, and accessible states for interaction.
+          </p>
+          <a href="#contact" class="btn btn-primary">Suggest a tool</a>
+        </div>
+
+        <ul class="values-list" aria-label="DevSpace principles">
+          <li class="value-item">
+            <span class="value-icon" aria-hidden="true">01</span>
+            <div>
+              <h3>Semantic first</h3>
+              <p>Landmark elements and clear heading order make the page easier to navigate.</p>
+            </div>
+          </li>
+          <li class="value-item">
+            <span class="value-icon" aria-hidden="true">02</span>
+            <div>
+              <h3>Mobile-first</h3>
+              <p>Single-column foundations expand at tablet and desktop breakpoints.</p>
+            </div>
+          </li>
+          <li class="value-item">
+            <span class="value-icon" aria-hidden="true">03</span>
+            <div>
+              <h3>Accessible by default</h3>
+              <p>Keyboard focus, ARIA states, and live feedback are part of the interface.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Community input</p>
+          <h2 id="contact-heading">Suggest a tool worth sharing</h2>
+          <p>Submissions are validated on the client to demonstrate basic JavaScript logic.</p>
+        </header>
+
+        <form class="contact-form" id="suggestionForm" novalidate>
+          <div class="form-field">
+            <label for="tool-name">Tool name</label>
+            <input type="text" id="tool-name" name="tool-name" placeholder="Raycast" autocomplete="off" />
+          </div>
+          <div class="form-field">
+            <label for="tool-url">Tool URL</label>
+            <input type="url" id="tool-url" name="tool-url" placeholder="https://example.com" />
+          </div>
+          <div class="form-field">
+            <label for="tool-reason">Why it should be listed</label>
+            <textarea id="tool-reason" name="tool-reason" rows="4" placeholder="Explain what makes it useful."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="submitBtn">Send suggestion</button>
+          <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo footer-logo" aria-label="DevSpace home">
+          <span class="logo-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span class="logo-text">DevSpace</span>
+        </a>
+        <p>Built by developers, for developers.</p>
+      </div>
+
+      <nav aria-label="Footer pages">
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="#tools">Tools</a></li>
+          <li><a href="#articles">Articles</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2>Social</h2>
+        <ul>
+          <li><a href="#" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="#" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="#" rel="noopener noreferrer">Twitter / X</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> DevSpace. Made with curiosity.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
